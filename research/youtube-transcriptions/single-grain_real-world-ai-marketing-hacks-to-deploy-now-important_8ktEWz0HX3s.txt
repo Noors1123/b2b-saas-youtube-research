@@ -1,0 +1,774 @@
+# Real World AI Marketing Hacks To Deploy NOW (Important)
+# Channel: Single Grain
+# Video ID: 8ktEWz0HX3s
+# URL: https://www.youtube.com/watch?v=8ktEWz0HX3s
+========================================================================
+
+please welcome my friend Eric Siu i guess I'm the 
+second to last before lunch so I stand between
+you and lunch so lunch is coming up all right so 
+um where's where's Tim tim's over there so funny
+enough uh Tim and I were we argued about Bitcoin 
+two years ago we're both speaking at a conference
+in Dublin um me and another SAS founder and uh at 
+dinner two nights ago we we were arguing about AI
+so I'm going to be talking mostly about AI for 
+this one and I know it's it's a hot topic for
+everybody and I'm going to be talking about a 
+couple things that we've been doing with AI and
+ultimately just show hands i know people don't 
+want to raise your hands here but who wants to
+cut cost with AI right who wants to cut cost 
+everybody you're all lying if you have your
+hand down right you're all lying um so I'm going 
+to go over there's there's three there's three
+options I think we can look at when it comes to 
+implementing AI and uh I'm just going to jump into
+it real quick so we're talking about saving and 
+um I think we talked about the podcast a little
+bit but just a quick note on the podcast we're 
+at I think 130 million downloads now so that's
+continued to grow but um Steve's talk tomorrow 
+is going to talk about how they get hundreds
+of millions of downloads a year right right Steve 
+something like that yeah that's a that's a thumbs
+up okay so I'm going to skip this slide as well 
+i think what's important for us to all understand
+now is that the game is changing when it comes 
+to building businesses and what I mean by that
+is how many of you have heard of uh Midjourney 
+midjourney yeah okay they're doing 500 million
+in annual recurring revenue now they got to 
+zero from zero to 200 million it took them 21
+months and they did it with 10 people and Cursor 
+which is a product that we use our our engineers
+use they got to zero to 100 million and I think 
+that took them what 21 months with 20 people so
+it seems to be 21 months two years that they 
+they're getting to to nine figures in revenue
+and so if we wanted to build a business let's say 
+I don't know in the 1990s or so it would have cost
+us millions of dollars in infrastructure and it 
+would have taken us a long time to get things
+done that's not the case anymore there's a lot 
+of leverage that's coming into our hands now um
+especially for people like me i'm not a bless you 
+um I'm not an engineer i I can't design either but
+a lot of that power that leverage is coming that's 
+that's becoming available to every single person
+here um 11 Labs is another one zero to 100 million 
+ARR in in another two years with 50 people or so
+so we're moving into a world of small teams big 
+businesses and that's something that I talk to
+my team about all the time i think we're going 
+to see a company with 10 people doing a billion
+in revenue i think we're going to see a a company 
+with one person doing a billion in revenue within
+the next 5 to 10 years or so and that's because 
+of all these products that are becoming available
+to us and so this graph over here shows that 
+the cost of intelligence is continuing to drop
+and what I mean by that is if you're to pay for 
+01 tokens and 01's not even the latest model with
+with OpenAI right now it's 03 01 this is from a 
+couple months ago you're paying $15 for a million
+tokens but if you want to pay for the China model 
+the Chinese model the open source model DeepSeek
+R1 and that that's not even the latest that that's 
+just from a couple months ago you're paying 55
+cents and so that's a 95 plus% decrease and not 
+only that Deepseek has also said that those costs
+are going to come down another five times by the 
+end of this year and so it's to me it's crazy i
+mean I mean for me I spend a lot of my Saturdays 
+on this stuff because not married no kids right
+so I'm a loser i just work on AI stuff all the 
+time um so if you can if you're fortunate enough
+to have that free time I I think that's what you 
+should be doing right now if there's any takeaway
+from my talk we can just end the talk right now um 
+because to me I'm just this is probably the most
+exciting time to be a business operator it feels 
+like I'm playing a video game and I've always
+that's all I wanted to do right like I've played 
+a lot of video games growing up and I'm like "Oh
+crap business is the best game in the world." 
+But business is even more fun now um if you can
+leverage this stuff and I think people are just 
+afraid when it's something that's newer but it
+honestly isn't that bad once you just start to to 
+play around with it um and so even this graphic
+over here this was made with chat GPD images right 
+and I think a lot of you have probably played with
+that in the last couple of of weeks or so um but 
+when I was doing these slides by the way one of
+my designers like "Oh yeah it's going to take me 
+a week to do that." [ __ ] that i'm not going to
+wait a week right i'm just right here we're good 
+right um pardon my language but we all want to
+decrease cost there's some other images i'm going 
+to show you another one in a second it took me two
+minutes to get what I wanted done and he had 
+a stock photo in here that I didn't like and
+we made some changes to it so the first pillar 
+of what I want to talk about when it comes to
+AI is the the do-it-yourself portion so I look 
+at it as there's DIY so do it yourself there's
+DWI done with you and then there's DFY which is 
+done for you right everyone likes to talk about
+agents i I don't think we're completely there yet 
+i I want a fully autonomous agent that can just
+read my mind and do everything I want and then 
+you know that's like your your top executives
+right they just hopefully been there done that 
+i think you just you trust them and then it's
+like you know sir or ma'am I I I found this 
+problem over here and I solved it okay great
+they just they just keep going right i think we're 
+going to get there we're not quite there yet but
+um just quick show of hands by the way and this 
+will probably one be one of the last times I do
+this how many of you have heard of let's say 
+Manis anybody anybody so Manis AI okay good
+that's a handful of you gen Spark anybody okay Rue 
+Code anybody okay got you guys all right cool so
+so there's one at least um so do it yourself this 
+is the very first portion over here where you're
+you're going back and forth with with these uh 
+these LLMs more right so simple example of that
+would be if you're creating these AI avatars for 
+example so this is an AI avatar that generates
+leads for $169 on Meta and it's completely 
+AI generated this is using a heygen avatar so
+that's H E Y Gen and it's using like a you can 
+port over your your voice using a product like
+11 Labs and I'm gonna drop a lot of tools here 
+don't worry this is recorded i think at least
+you have my permission i think we need permission 
+for each person but for sure I think my recording
+will be available um but hey Jen 11 Labs you can 
+you can make ads like this and I think we're going
+to get these these ads are going to get better 
+and better over time but this is this to me is
+a new media game so there's no excuse now in my 
+mind to not be faster overall but not be faster
+also just to be faster when it comes to making 
+new creative there's no oh I'm going to wait a
+week for that oh we it's going to take us like 
+two months to storyboard that no no we're not
+we're just not going to do that right um and 
+if people are too slow I I don't know if you
+guys have read the the Shopify CEO's memo from 
+two three weeks ago his memo on AI excellence
+is exactly what I think everyone needs to just 
+deploy throughout your whole entire organization
+it's basically like hey you either we expect that 
+you know reflexive AI and if you're not there like
+you're probably just not going to work here and if 
+you're if you can use all the if you can be more
+efficient without AI well good more power to you 
+but that's that's unlikely right so I think it's
+on us as business operators here to establish what 
+the standards of excellence are and to hold people
+to those standards and if they don't want to live 
+them then there's other places to work that's how
+I see this stuff um on the left side here this 
+is using chat GPD images so the left side you can
+see this is my team using uh it's a very bland 
+ad there's no colors or anything like that and
+if you just dump that image you just drag it over 
+into chat chat GPT you just say "Hey can you make
+it can you add some spice to it can you make it 
+more tropical?" It does that it will transform the
+creatives for you and this takes a minute or two 
+minutes to do and that's mostly chat GBD taking
+time to create those images for you but no longer 
+do you have to wait no longer do you have to wait
+but also you know when you make revisions like 
+this is how much does it cost you a couple hundred
+i don't know depending on who you're working with 
+maybe a couple thousand dollars like I don't know
+right i I just want to save money and move faster 
+that's all I care about at the end of the day um
+so that's that and this image over here by the way 
+that robot it was just an arm before so I dumped
+that the original stock image into chaty images 
+i was like "Hey just make it into a robot." And
+that's what we get right doesn't even take 
+like a genius a stupid prompt from my end
+just make it a robot right um so this is now 
+now we're over to done with you and and we
+have an upgraded stock image over here um so 
+a lot of people like to talk about agents but
+the the precursor to all this agent stuff are 
+these autonomous um workflows right the agentic
+workflows and so this is Mattis over here this 
+little video what Manis is doing is it's coming
+up with those of you that are familiar with SEO 
+very high intent longtail keywords so an example
+of this might be if someone's searching for how to 
+integrate Netswuite with Salesforce very longtail
+keyword right whoever's searching for that they're 
+likely to convert right um so you want people
+searching for high intent keywords but also you 
+don't want to spend hours and hours of time doing
+keyword research or going to your SEO agency 
+and waiting a week or two for keyword research
+no we're just going to open up something like 
+a Manis this is using Manis right here and then
+Manis will find the keywords and then it will scan 
+my blog to figure out what the writer guidelines
+are and if it's figured out that I we like our 
+blog post to be 1500 to 2,000 words or so and we
+want we want examples we want we want tables we 
+want links and things like that it does that and
+not only that it will create these high-quality 
+blog posts all in one shot in one prompt it came
+up with the keywords and then it scanned my blog 
+and then it came up with the blog post and then
+we have a human in loop that will evaluate it and 
+then boom we're good to go right and so this might
+take now 30 minutes instead of taking weeks and 
+and thousands of dollars to do it and so the cost
+of doing SEO is coming down and that's a whole 
+another conversation um I I think traditional SEO
+is just completely screwed right and we'll come 
+back to that in in in a second i think um you know
+we've got to we've got to adapt over there and so 
+this is a little fun thing that I did so this is
+using Gemini so this is done with you we're going 
+back and forth now with the AI right so the last
+one we're going back and forth managed i have to 
+I might have to approve the blog post i might have
+to approve the uh the different keywords that it 
+comes up with or the different writer guidelines
+um but it mostly does the the work on its own in 
+this case I made a I made a little Mario game over
+here and if one of my introduction pictures I was 
+wearing this leather jacket I dragged that picture
+into this and I said "Hey make the character into 
+this character." So so that that little character
+in the middle is wearing that letter jacket that 
+that's me in the middle right so so this is the
+little Mario game that I made i'm like "Okay 
+make this like a Mario game sidescroller i think
+everyone knows Mario but it's a Mario game but 
+it's also a Minecraft game too so you can like you
+know put up blocks you can mine blocks and things 
+like that." Um and so this is cool and I had to go
+back and forth with Gemini on this one to figure 
+out what the what the bugs were but I was just it
+was doing most of the work but it was still very 
+much done with you back and forth and so literally
+you can go make games with your kids right now 
+like you are now all cooler parents right u so
+not only that not only that I now you know what 
+I do now i take all my boring SOPs I take all the
+critical SOPs and I dump them into a Gemini and I 
+just say "Hey make this into an interactive game
+because everyone likes to play games right how do 
+you make your how do you gamify your organization
+more?" You can do that now you whatever game you 
+want to make just drag your SOPs in drag all your
+operating procedures in and just figure out how 
+to gamify and when you're onboarding people how
+do you gamify that and so that's the purpose of of 
+of doing this we're actually running an internal
+almost like a competition right now where we're 
+paying we're paying people to show us their best
+aid ideas what kind of results they get and then 
+at the end of each month the winner we all vote
+on the winner they get 500 bucks and the grand 
+champion at the end of the year they get another
+thousand bucks or so but we're keeping it top 
+of mind and whoever is bringing it we can see
+whoever's not bringing it we have our eye on you 
+too right and this is not to say oh I'm I'm I'm
+excited about firing a bunch of people no I'm just 
+excited about raising the standards ultimately
+and I think we should all be excited to do that 
+so that's on the Mario game um and I don't know
+about you guys but again I don't have developer 
+skills so most of you have probably heard of
+cursor most of you have probably heard of replet 
+and so for someone like that's not technical like
+myself if I'm using a replet or cursor these 
+are IDs or you can just call them code editors
+you can go into them and say hey I let's say for 
+example I have a custom homes company right so
+this in the white box over there it's this is 
+actually interior design tool so this is like a
+interactive home tool that we can maybe give away 
+to customers to get more email optins for example
+um and it will actually code it up for you or if 
+there are screens that you like there's websites
+that you like for example there's one called mobin 
+m o bb i will show you for whatever reason they
+have access to all these apps they have access to 
+all of these these websites and you can drag these
+screens in and say "Hey I want to make an app like 
+this." And it will do it for you it will code it
+for you and you can even get to the point where 
+you can deploy this so it will figure out hosting
+for you it'll figure out all this other stuff that 
+you don't want to figure out as a developer replet
+will do that for you if you're more technical 
+you would use cursor and the one thing I'll say
+and Sean's actually back there my CTO um Sean how 
+much faster are we with with cursor now five times
+faster 10 times faster how much faster are the 
+developers 10 times faster right crazy and so how
+many of your engineers are using cursor okay three 
+of you you liars um so if you're not using cursor
+you got to be using cursor your your engineers 
+have to be using it if they're not on top of it
+it's like why are they not on top of it right and 
+again I'm not even technical if you're looking to
+prototype things you might be using Vzero so Vzero 
+for nice screens that you're looking to do um for
+software it could be for landing pages that you're 
+looking to do and you can do it very quickly and
+so now instead of saying "Oh you need to do a PRD 
+you or you need to write a memo," we're just like
+"No just just mock it up using this." Like it 
+should go default to making prototypes that way
+the lift becomes it makes it way easier for your 
+team to get things done ultimately when you have
+it thought through a little more so that's what 
+I'd say now this over here is one of our agentic
+workflows that we built internally and so when I 
+talk to my SEO team I know our team does a lot of
+wrote boring work and so we're just like dude just 
+tell us what what's all the annoying stuff that
+you have to do oh internal linking from an SEO 
+standpoint oh you have to do consolidating content
+deleting content updating content oh we have to 
+create highquality blog content okay like all this
+stuff and then we're just like okay how about 
+we just build something internally that we can
+use and so we have a product that basically will 
+figure out help you create internal links at scale
+and do all these things and then this is just 
+for us we're we're just like okay how do we build
+these things to make our our team faster but also 
+I I'll get to this in a second um maybe I'll wait
+for a second but my point is building products 
+like this is becoming a lot easier because things
+like cursor be allow us to be a lot faster and so 
+using ClickFlow we're able to do this stuff for
+our clients and because we're talking about SEO 
+right now earlier I just said that traditional SEO
+is is screwed right um and then Neil my better 
+half for the the Marketing School podcast he's
+going to be doing a talk later today um we now 
+think of SEO as search everywhere optimization
+it's no longer search engine optimization so what 
+I mean by that is if you think 15 years ago the
+only game in town when it came to organic reach 
+was what it was SEO right there was no Instagram
+there was no YouTube there's no LinkedIn like all 
+that stuff was very nent and some of it didn't
+even exist and so if you think about it now it is 
+YouTube second largest search engine in the world
+sean was talking about that a little earlier so 
+second largest search engine in the world i think
+that's by far the biggest opportunity um in the 
+next 5 to 10 years from a social standpoint and
+I I'll give you an example here um for one of our 
+products which one of our products Carrot one of
+the guys came through he was watching a YouTube 
+video and I said "How did you hear about us?"
+He's like "Well Eric I was taking a dump and um 
+that's how we found out about you guys and then
+I just signed up right there." Like literally 
+on the toilet watching a YouTube video and he
+signs up like "Right." So what I think Sean 
+said something along the lines of a YouTube
+subscriber is way more valuable than any 
+subscriber i actually believe that to be
+true because they can build relationships with 
+you at scale and so my intention with this one
+is whatever is private here I'm going to take out 
+but I'm going to put this on my YouTube channel
+because one other example I couple months ago I 
+spoke at a conference in Germany put that talk up
+110,000 views right and a lot of leads came from 
+that and so that's new game now we can't just be
+resting on our laurels it can't just be organic 
+search anymore it's got to be everything right so
+that includes Amazon that includes app store 
+optimization that includes whatever LLM that
+you're trying to optimize for it's now everything 
+and this graph that you see here that's HubSpot
+Shopify and I believe Zapier that's all of their 
+traffic going up and to the right that's their
+community traffic and so those of you that can 
+build online communities you can use School or you
+can use Circle these are all products that you can 
+use to build these communities and watch organic
+traffic go up and to the right because that's what 
+h that's what's happening for for Reddit right now
+that's what's happening for Kora that traffic's 
+becoming more valuable that content is becoming
+more valuable because Google knows that everyone's 
+just producing a bunch of robotic content right
+so if you can have more user generated content um 
+the better for you the more user generated content
+the better so real world wins here so we when it 
+comes to SEO traditional SEO I look at it as a I
+think it's dying i think it's it's it's on its way 
+to being dead right but it's not quite dead yet i
+look at it as a cigar butt business so Warren 
+Buffett likes to talk about you know you get a
+few more puffs out of it right i think that's 
+the case with organic traffic right now and so
+these are all our our results using programmatic 
+SEO so we rank for about 3,000 agency keywords so
+e-commerce agency programmatic advertising agency 
+and then a lot of service agency keywords this is
+what works for us if you think about Trip Adviser 
+they rank for what they rank for fun things to do
+in Rome fun things to do in Japan fun things like 
+millions of permutations of these right they ran
+for at at their high point maybe 125 million 
+keywords or so and I'm not saying you guys need
+to create millions of pages but even 200 pages or 
+so of high intent content and these are templated
+pages and then you can leverage OpenAI's API to 
+do this and now chat GBT images has an API as of
+yesterday um you can do this stuff too and the 
+more you can do this the more you can leverage
+this right now and take advantage of the dying 
+website traffic that's happening right now that's
+just another advantage that you'll have for the 
+next couple years so earlier I mentioned okay so
+with with all these products that we're we're 
+building internally so with clickflow or with
+carrot these are personalized landing pages that 
+we have with carrot and then these are this is
+like our personalized LinkedIn accountbased 
+marketing software my point of showing this
+is the only two modes I see in the next couple 
+years are one distribution and two data and so
+I talked to my team I'm like okay we can build 
+these features how do we give this stuff away
+for free how do we build funnels for each one of 
+these features and just give them away for free
+so earlier you heard uh Tim Solo talking about 
+this from Hrefs tim's like "Yeah we give this this
+this calculator away for free." And now Neil's 
+back there neil gives away some stuff for free
+as well when it comes to his software the more you 
+can do that the better because I think the cost of
+creating these lead magnets or these these really 
+interesting ebooks these tools things like that
+the the bar is getting lower there and more people 
+are going to do that so that means if you can zig
+where other people are zagging where it's it's 
+getting more difficult and if you can build stuff
+like this where maybe it's not out there and just 
+give it away for free that's another advantage
+and then this type of stuff will attract a lot 
+of links from an SEO standpoint you get a lot
+of attention and this is the type of stuff when 
+I post it to LinkedIn 100,000 impressions on this
+one tons of enterprise leads come through this 
+and uh what is this 1300 comments 700 likes and
+uh again 100,000 125,000 impressions this stuff 
+works and so tying everything together here one
+can you build stuff and then give it away for 
+free and then take that whatever interesting
+features you have and then go f go talk about it 
+where there's good organic reach cuz when I threw
+this post up it was just random I think it was 
+like random November and I decided to throw it up
+because I I was I was just like what would happen 
+if I just said hey we built this thing over here
+comment ABM if you're interested and then boom 
+it just blew up anybody here can do this it's
+not like I have a giant LinkedIn following right 
+it's it's not that big compared to a lot of people
+um compared to Adam Robinson who's not here 
+who'll be speaking tomorrow though so you should
+check out that one couple more things before I I 
+leave you guys so I talked about distribution and
+uh it says avatar distribution guys so this is 
+avatar distribution so this guy I talked to his
+name's Rowan Chung and he built this Instagram 
+from zero to 100,000 followers in a week in a
+week and not only that he collected 5,000 emails 
+he writes about AI stuff all the time he's got
+about a million followers on his on his email list 
+and all he does here these are all AI generated
+videos at the bottom of these videos you can 
+see that's his 11 Labs uh sorry that's his Hey
+Gen avatar and he ports it over he ports over his 
+his voice using 11 Labs and his team will edit the
+B-roll and all he talks about is AI stuff and you 
+can see it so bottom left video or left video 2.6
+6 million views and then 1.7 million views and 
+then 230K and then I don't know something like
+30K or something like that but he built this 
+audience really quickly and he uses Manyhat to
+collect the leads so whenever someone responds to 
+the one of the the posts his ManyHat bot will DM
+and then what will happen is collect a bunch of 
+emails that way so I think we're going to see a
+lot more of this these videos they're like I don't 
+know caught like a 7.5 out of 10 or so i think
+we'll get to 10 out of 10 in the next couple years 
+so that's avatar distribution and what you can do
+I mean you can daisy chain all your your tools 
+together right now so you can leverage you know
+chat GPD operator you can leverage manis you can 
+literally take any of your SOPs or looms and you
+can have manis watch the looms and then what it'll 
+do is it'll actually execute on whatever process
+that you have and so you can leverage Gemini 
+here to write the script for you so whatever
+new content is happening around your industry 
+could be for uh AI could be for homes could
+be for digital marketing you could have Gemini 
+create those scripts for you and then also Gemini
+can scan YouTube videos too if you're you're out 
+of ideas right um and then hey Jen I mentioned a
+little earlier you can make your avatars and then 
+chat GPD operator again or I actually prefer Manis
+if I'm being honest because Manis will watch the 
+whole Loom video and it I look at Manis as like
+a A player employee it just it just does what you 
+need it to do um chat GPD operator it's it's kind
+of like a C player employee where it needs to ask 
+you for instructions all the time so Manis is the
+one I'd be using and I think it's available to 
+the public now um if not you can DM me and I'll
+try to get you access to it um because I I bug the 
+founder about the the invite codes all the time so
+just let me know um but yeah daisy chaining these 
+together and when you're daisy chain these things
+together you could also think about how do you 
+storyboard from an automated standpoint how can
+you create more interesting ads faster you again 
+you don't have to wait weeks to get a storyboard
+done this is all done through chat GPT over here 
+so chat GB chat GPD images again you'll get your
+work done a lot faster and then now we're on to 
+the last part and I I've tried to jam as much as
+I can into this talk so um hopefully you guys get 
+something from it but done for you this image is
+also generated from chatb2 so that's basically 
+me working with the robot over there and this
+is where we are right now so I I've talked quite 
+a bit about Manis and it's probably my favorite
+right now um but Gen Spark I haven't talked about 
+Gen Spark let me talk about Gen Spark really quick
+so Gen Spark is another Chinese AI and what I 
+did the other night so we had 11 people for a
+restaurant reservation i was too lazy to call 
+the restaurant so I went to Gen Spark and then
+GenSpark makes phone calls for you so I went 
+to Gen Spark and I said "Hey uh can you change
+our reservation from 11 to seven people at this 
+restaurant Makoto which is across the street by
+the way?" And we do have a reservation for Makoto 
+by the way that's that's on the list but that's a
+side note um so it showed me the interaction that 
+it had with the staff and it changed a reservation
+from 11 to seven people and it actually made one 
+of my reservations from earlier this week when I
+got in on on Monday um it will plan trips for you 
+as well it'll make phone calls for you and I think
+that cost me like $17 a month or something like 
+that so genpark.ai but they're not paying me to
+say this just because I'm Chinese um it's it's 
+Don't worry they're they're good products uh
+so so okay on the right side on the bottom right 
+I'm not even gonna talk cloud ru code you can use
+uh vs code editor if you don't want to pay uh 200 
+bucks a month for for manis you can use vs code
+editor and then just combine it with rue code and 
+your your cloud API key if you it's going to take
+a little bit of work but you can in essence get it 
+for free you still have to pay for the API calls
+um but Lindy okay so Greg Eisenberg is speaking 
+tomorrow and I I think he's actually here but
+um I was watching a interview he had on on 
+YouTube and this product lindy.ai wasn't there
+six months ago and the founder kind of asked him 
+to be back on the podcast and uh Greg was unsure
+about that i was talking to Greg about this um 
+the other night and Lindy is pretty insane now
+so Lindy.ai again bottom right I I spent this past 
+Saturday I I think I spent like five hours on on
+Saturday um and think about it this way we're 
+all looking for for for more great people right
+and so one of the criterias that we're looking for 
+is we want people with a history of at least one
+promotion or at least two promotions but to have 
+to sift through that on LinkedIn is kind of a pain
+in the butt so I went to Lindy i was like "Hey 
+we're looking for people with at least one to two
+promotions uh we're looking for SEO managers with 
+at least one to two promotions um and they have a
+track record of talking about AI." Literally 
+it popped out three for me and these three
+people looked amazing and it showed it showed 
+the rationale too it's like these people have
+two promotions at least um and I'm like "Oh that 
+looks good okay now give me 20 of these it did it
+for me it will do the outreach for me it'll find 
+all their emails it'll do all the outreach for me
+and so now I'm like okay well now our recruiters 
+are going to be faster as well that's a good thing
+and we're going to find people according to the 
+exact criteria I'm looking for because typically
+what happens um when we work with recruiters is 
+um they they just don't have all the time to do
+all this research well now the robot can do it 
+for you so lindy.ai um I think they have like
+a free plan so you can check that out and then 
+all of your SOPs all of your documentation all
+your Loom videos Manis can watch it Jensen Spark 
+can watch it Chat GPD operator can watch it but
+it kind of sucks right now but it'll get better um 
+but they're all useful now right and and I I think
+um you know Aaron Levy from Box talks about all 
+the stuff they're doing with AI all the time and
+they have all of all this documentation all the 
+searching that you can do um and and making all
+that historical data um more valuable now right 
+can literally read a K1 in in in a couple of uh
+seconds or or minute or so right um if you're 
+looking if you're if you're an investor um so
+all your your documentation is now valuable it's 
+the problem I've always had with SOPs and looms
+i'm like man they become outdated pretty quickly 
+um but now the AI can use it and the AI can keep
+it updated that's pretty cool by the way this 
+is a catchy image here too so um I was talking
+to my team about a week ago or so and I was 
+like guys this is the future that we're going
+into it's going to be you're going to have a human 
+operator at the top and then you're going to have
+these AI managers and you're going to have all 
+these agents at the bottom you're going to have
+tens of thousands of agents that you're working 
+with right hundreds of thousands and um she said
+"Well I don't want to just operate a bunch of 
+robots." And I said "No no no that that's not
+the right way to look at it the right way in my 
+opinion to look at all this stuff is make a list
+of all the stuff that you hate doing and then you 
+just hand it off and then you're at the top and
+you're just making sure that things are working 
+correctly and you just have a lot more leverage."
+And I can tell it's really easy for me to see even 
+in a Zoom meeting who's bought into this stuff and
+who's not really easy to see this stuff right if 
+you're struggling with B2B marketing you've got to
+check out Carrot carrot allows you to personalize 
+your LinkedIn ads in minutes not weeks it also
+allows you to create personalized landing pages 
+and you also have influence pipeline reporting
+that will show you exactly if your B2B campaigns 
+are performing if you want to get on the Carrot
+weight list all you have to do is go to carrot.ai 
+to learn more join us on the crusade to make B2B
+marketing easier this is interesting this is kind 
+of you know we're we're behind the scenes right
+now um this is where we bleeped this part out 
+but um a lot of CEOs I talked to right now nicest
+people in the world one I talked to recently 
+he's like "I just fired my agency." I was like
+"Why'd you fire your agency?" He's like "Well they 
+haven't passed on the efficiencies to us." I mean
+what do you mean by that he's like "They haven't 
+decreased the cost or they haven't increased the
+output or they're not using AI." Like all three 
+are bad i'm like "Oh yeah makes sense why you'd
+fire them." Um and so my my point of seeing all 
+this is that we're we're moving into a world where
+we just have to be a lot faster um and we we can't 
+just rest on our laurels right and so when I go to
+my team I'm just when I expect them to understand 
+this stuff um the reason I want them to understand
+this stuff is because these CEOs tell me that 
+they're on a rampage right now and when they're
+on a ramp they're like "These people need to go 
+this entire team needs to go." Literally we talked
+to someone yesterday he's like I want to fire my 
+entire marketing team right and so I'm doing my
+best to protect my team and I'm also doing my 
+best because I just want to work with the best
+people because it makes work a lot fun a lot more 
+fun um and and that's how I look at it so this to
+me is really fun this to me is not very dystopian 
+i'm just like you know people the people that that
+align with this great you can you could we'll 
+have a lot of fun working together people that
+don't then there's a door right there's a bunch of 
+other companies that you can work at um so this is
+our practical implementation spectrum here so if 
+you look at the very left that's DIY so you might
+be going back and forth with chat GPD images 
+there and then as we shift towards the DWI so
+done with you so do it yourself in the middle 
+is done with you you have replet right replet
+you have to go back and forth and then maybe you 
+can deploy and then you have clickflow that's our
+agentic workflows that we use um and I'm not 
+saying you need to use any of these these are
+just examples purely and then in the orange over 
+here you have manis and manis it's a little more
+autonomous but there's still a little bit of back 
+and forth and when we go full spectrum to DFY done
+for you nothing I don't think we're I don't think 
+anything's quite there yet right um I think we're
+we're we're getting a lot closer but maybe in the 
+next year or so we'll see fully autonomous agents
+that function like a player employees that's 
+how I look at it this graph over here by the way
+um the key takeaway from this graph is if you're 
+looking at SEO costs maybe you're decreasing cost
+by 80% or so 90% images cost maybe 80 90% or so 
+um yeah take a picture everyone so the funny thing
+guys is this image was completely generated by 
+chat GPD images and is not a real image so but the
+message here is that you should be able to figure 
+out how you can decrease your costs 60 70 80% or
+so um and I know there's a lot of agencies here 
+i think it's our job as agencies to figure out
+how we can pass those costs over to our customers 
+um and I think we'll build a lot of goodwill that
+way and who knows what will happen but I I'll 
+tell you this like our customers aren't stupid
+they are looking at why we aren't passing those 
+costs over um so there's that and I look at it
+this way so at the very bottom over here the the 
+black line that's just straight that's no AI okay
+and you can argue that maybe it should just go 
+downward too and then the orange line over here
+that's a single AI workflow you can look at it as 
+a maybe even a single AI agent in the future but
+if you stack these agentic workflows and you stack 
+these agents in the future you have a much steeper
+line and that's where I think people are going 
+and I I think there there's got to be someone
+that's obsessed about AI at your company right now 
+the best founders that I talk to when we talk to
+behind the scenes in in my little friend group 
+chats all we talk about is AI what are you doing
+over here what are you doing over here dude this 
+is so you got to check this out right um that's
+where it's all going and I think ultimately in a 
+time where the cost of intelligence is dropping
+it's on us to make sure that we're keeping 
+the speed up and and increasing that speed
+drastically um the last thing I'll say over to 
+you guys is um I create a lot of content on this
+stuff so that QR code over there that's basically 
+our newsletter we all I do is nerd out on on this
+AI stuff and the latest stuff in marketing but um 
+that being said we have a lot more speakers like
+this um I think we're going to see a lot more 
+tactics um and yeah that's it thank you so much

@@ -1,0 +1,1746 @@
+# How to improve Demand Gen for your SaaS business (Chris Walker)
+# Channel: Refine Labs
+# Video ID: XcpG3aJkB5w
+# URL: https://www.youtube.com/watch?v=XcpG3aJkB5w
+========================================================================
+
+[Music]
+when you start a new business or you
+want to scale up speed is important
+with the right network
+and people who know what you are doing
+you gain velocity
+you can learn from other sas companies
+about their successes but also about
+their mistakes so that you can avoid
+them yourself
+good stuff it is 4 p.m
+uk
+on thursday the 28th of october
+how is everybody doing those that are on
+time
+say hi in the chat let us know
+who is here i'm very excited
+for today's
+member workshop
+this has been one that is uh been
+requested on demand
+by some of our
+our members
+and uh and it's great actually that
+you you think you know everybody in sas
+but you don't always and i get to
+discover some amazing people
+that are creating a lot of value
+you know within our our industry through
+our members so we
+appreciate that so i've been listening
+to our our guest today's podcast and
+learning a lot
+myself
+i see you might be
+here we go we're in the
+sessions chat so if you pop over
+for any communication we'll go into the
+sessions chat
+and
+i will shortly introduce
+my guest but let us know who's here in
+the uh sessions chat
+so today
+we have got a workshop on how to improve
+your demand gen for your sas business
+even
+i'm obviously uh alex zuma and
+uh we've got
+chris walker
+uh joining us who is the founder and ceo
+of refine labs and
+refine labs
+is a progressive demand generation
+agency that challenges the status quo in
+b2b market marketing uh and works with
+b2b sas companies
+and before that
+chris has been leading marketing at two
+b2b firms
+where he's really kind of like
+specialized uh around demand gen also
+hosting the very excellent state of
+demand gen podcast
+which i've been listening to so recently
+and i think i know a few of you listen
+to as well um so with that let's welcome
+chris
+up here
+and
+we will kick this off
+there we go hey chris we're on here
+great that's good
+um
+thank really uh appreciate you taking
+the time out to speak to the sastop
+founder members here and
+answer some of their questions and some
+of my questions that i can uh sneak in
+as well
+are you are you in boston today
+i am in the lovely city of boston yeah
+and uh i can hear the accents of looking
+forward it looks like afternoon for some
+people and it's good to uh connect with
+the crowd from the uk and emea yeah
+definitely thanks for that i see dave
+graham's here he's in the uk justin also
+in the uk
+valentin uh actually i'm not sure where
+your base valentine let us know in the
+chat
+uh so like we said this is a a special
+uh edition for the sass.founder members
+chris uh has the audience uh here
+i'll we're gonna focus around demand gen
+marketing if b2b sas companies
+i'll start with a few questions but for
+the members
+if you start thinking about your
+questions for chris if they pop up
+throughout if you've got some
+pre-arranged
+questions
+drop them in the chat we'll largely
+be
+taking your questions this is the
+opportunity for you to ask chris
+your questions but i'll kick it off
+and so chris given that
+i think pretty much like all of the
+audience here
+they're founders and mostly ceo founders
+so what should they
+really kind of be doing
+in terms of like
+understanding marketing and being
+actively involved in marketing for their
+business what are your thoughts around
+that
+is that something they should just be
+delegating to the marketing team or like
+how actively involved should they be
+yeah so i got that question taken down
+but i'd like to go like a couple steps
+back for people so people understand
+kind of like where i'm coming from here
+and so the first five years of my career
+i spent
+as an engineer
+developing software a process engineer
+working on manufacturing lines trying to
+make them more efficient trying to
+improve gross margins
+and then working inside of product
+management where i would go out and
+speak with customers to decide what
+features and products and things that
+we're going to build
+and then 2016 happened
+and i was with a company where the
+products were already developed it was
+in medical device so product cycles are
+long because of the regulatory concerns
+and the issues so
+it was basically a full-on commercial
+marketing role
+and the thing that i picked up on at
+that time that i didn't see a lot of
+people pick up on
+is that the way b2b buying was happening
+was completely changing
+that b2b buyers were able to do most of
+the buying on their own and that's how
+they preferred to do it while companies
+still wanted to have a sales rep
+involved for most of the process
+and so
+that's where i started to figure out and
+and where i basically bet my career
+on demand gen
+and not from a perspective of like i'm a
+marketer and i'm going into demand gen
+as in i knew that i was going to run a
+company i didn't know what it was going
+to be a service company i expected it
+was going to be a product company maybe
+we'll get to that later
+but
+i knew that i was going to put to build
+a to build a company on my own and i
+started to figure out that marketing was
+the best way to get things done outside
+of product
+so once you have a product the way that
+you actually move to like true
+commercial viability and scale today
+i believe to be through marketing more
+so than sales i know a lot of people
+argue with me on that topic
+and that's totally fine that's just the
+way that i see it with with well
+executed marketing i think that's like
+unbeatable
+from a commercial standpoint so with
+that said
+getting involved in marketing
+this is really interesting because i
+think i look at marketing more
+holistically than people in this room
+might so i want to break down kind of
+like
+how i look at i look at it in a very
+quote unquote traditional sense so
+product place price promotion basically
+the entire marketing mix
+involved with where like who are we
+selling to what are we selling how is it
+positioned how are we going to price it
+relative to other things in the market
+things like that and so step one for
+founders and the thing i spend a lot of
+time i i worked in early stage companies
+and spend a lot of time consulting with
+early stage companies because they
+aren't they don't work with our company
+specifically
+and the thing that i see is a lack of
+customer understanding which then drives
+the product
+roadmap and so as a ceo founder i think
+the number one thing that you could do
+especially sub 10 million arr
+is to really go out and talk to
+customers and really outside of the
+things about your product and really
+understand what's going on and segment
+segmentation is a huge one sas companies
+whether it's horizontal or vertical just
+want to have the biggest tam and sell to
+as many people as possible the real
+value in the early stage it's a path
+that we've taken here at refund lab so
+i'm happy to go through details of what
+we did
+is to segment so deeply so that you can
+build and message your product around
+exactly that person where it's almost
+guaranteed that they're going to buy
+because it's so specific to them and and
+when you get specific other companies
+don't get specific like that so you only
+you really look like the only solution
+and so we have one which is customer
+understanding which should then drive
+product right so there's one piece i
+call that like almost foundational
+marketing like a lot of that stuff
+should be done
+before you're going to go and actually
+do promotional demand gen type of
+marketing i know that in
+these types of companies it needs to
+happen in parallel right so i'm talking
+in theory they should happen kind of
+like sequentially but that's not how it
+works
+but you get my sense
+and then when that's all set up then you
+move into promotion
+and demand gen you start working through
+okay now we know who we're targeting
+we've gone out and talked to these
+people so we know that they want our
+product we know why they buy it we know
+what problems and pain points it solves
+we know who doesn't have these pain
+points and problems so we're not going
+to be we're not going to target them or
+we're not going to spend time there
+and and so to answer your question i
+kind of got into some details there but
+to answer your question i think that as
+a
+as a founder of a company you basically
+have two two main paths that you can
+take you have commercial and you have
+technical and product and so you as a
+founder need to decide which one are you
+and if you're a technical one don't you
+don't have to go over and be the the
+commercial
+founder
+maybe you have a co-founder maybe you
+just need to find the the executive and
+give them a nice piece of equity in
+order to go and and move that ball
+forward
+and so it's recognizing what your skills
+are
+i'm uh
+lucky that i'm like
+i would say that i'm mainly a
+commercial ceo however
+i understand the details of engineering
+and building products well enough to
+understand timelines and understand how
+to judge whether people know what
+they're talking about and so as a ceo
+you need to be able to understand the
+other functions of a business
+but when you think about where you spend
+your time and how you allocate your
+energy i would recommend looking at
+those two
+lanes and then picking one
+thanks for sharing that and and
+understanding from what i've learned
+about your journey with refined labs
+right
+but the business is a couple of years
+old and you've grown it pretty quickly
+and your marketing
+is focused mainly on podcasts and
+linkedin
+and that's it i mean when i'm dumbing it
+down and feel free to like
+correct me but really kind of these two
+channels
+can you tell us a little bit more about
+that and that and why you pick those
+particular channels and obviously i
+guess kind of like with with the with
+the sas companies it's probably
+different in each cases but what what we
+could learn from that for those that are
+uh that are here
+yeah so
+i think
+some of the things that people
+don't see that happen in the background
+at my company is that
+the way that we think about marketing
+and the way that we execute marketing
+the way that we communicate and execute
+like is completely different than how
+people do it right now and so that's a a
+subtle thing like it's our product
+it's highly differentiated in which case
+we don't even believe that we have
+competitors right people will perceive
+that there are alternatives but when you
+actually like go and look at what's
+happening we don't have any competitors
+and so that's a key nuance that a lot of
+people don't recognize
+from there
+you have like why we chose
+linkedin and podcast it was really
+linked in first
+and the reason is because there are
+times inside of social networks where
+you have enormous opportunity
+the and it was very clear in 2019 that
+there were a lot of people spending time
+on linkedin and not a lot of people were
+publishing content there and i started
+to
+create content in two places for my
+business in instagram and in linkedin
+and within a two three month period of
+time it was very clear like forget
+spending time on instagram
+low organic reach mature platform
+and move to
+all linkedin and that's what we did
+and um have been committed to that
+channel for a very long period of time
+in which case at like in 2019 i could
+put a post out on saturday morning and i
+knew that a million people would see it
+and
+you've been doing daily postings since
+then right
+i've been doing almost daily right at
+the moment my cadence is like four or
+five times a week so it's not every
+every day but for the first year it was
+basically every single day
+and and from that
+linkedin podcast obviously other things
+you've been able to kind of like grow
+the business you've got uh
+how many customers sort of right now
+yeah
+there's one point on there that i want
+to make for people but the key
+is knowing which channels are the best
+to use right now
+not the ones that hubspot used 15 years
+ago to build their company or the
+tactics that salesforce used to get to
+50 or 100 million are in 2005 or
+whatever
+growth path they were on it's about
+what's working right now the best which
+requires you to
+not look at what other people have done
+and to actually be masterful in the
+details of what's happening right now
+with your customers so that's another
+thing that you're going to get if you go
+out and do the customer research
+everything that i'm going to talk about
+revolves back to understanding your
+customers well so you can develop
+products message and market in the right
+places
+so when you understand people
+well
+your customers they're going to tell you
+hey like i spend time in this community
+what are we in again
+sas talk in this community i um also
+spend time looking at linkedin and
+i go to these types of events and i do
+this and then you kind of like that's an
+easy way to craft your marketing mix
+just listen to what your customers say
+you could do a survey to the decision
+makers at your
+like top 100 500 accounts
+and see where where do you spend your
+time and then you could literally just
+start to allocate your marketing mix
+that way it would point you in a much
+better direction than what companies use
+right now which is look at a traditional
+playbook that was recycled from 10 years
+ago and then start to implement it
+yeah we see we do see that
+sometimes around like predictable
+revenue let's say that was obviously
+written
+however many years ago uh i want to say
+like 10 15. it served a lot of
+businesses kind of well to a certain
+point but you know is that still working
+now and actually
+since then i've seen he even i think
+justin one of our members uh pointed me
+in the direction of an author who's
+written a book called like death of the
+sdr which is uh you know talking about
+like you know how predictable revenue
+really you know doesn't it's not really
+working like right now like as as
+as well as it should uh and how like you
+know you should have one salesperson
+take on kind of like all the roles uh uh
+as such so your your thoughts are uh
+around that yeah my thoughts is that
+it's
+not necessarily it could be the death of
+the sdr but the way that i look at it
+it's the evolution of the sdr
+which is that up to this point and i've
+just watched companies do the same thing
+which is higher
+you know at a 1 million are type of run
+rate hire five people straight out of
+college or like mid early 20s
+that don't understa have never done
+their customer their the people that
+you're targeting's job cannot and then
+you're going out and targeting a cfo or
+a ciso or a vp of finance or a head of
+people
+and they're expected to go out and and
+bring value to those people to be able
+to move them forward in a sales process
+to be able to make it worth like as an
+executive and i'm sure everyone can
+imagine here like my time is valuable
+and so when i like want to buy something
+i want to spend 30 minutes with somebody
+that can add value and let me know
+whether or not this solution is going to
+work for me and help me understand that
+and i just don't see that being the
+hiring profile of what people are
+looking for right now because it's just
+churn and burn book meetings who cares
+what happens after that who cares about
+the customer experience is what it's
+ended people don't say that directly but
+that's how i that's how i feel as a
+consumer that goes through a lot of
+those sales processes and so i've moved
+to and it's a really holistic go to
+market change when people do this which
+is that
+a lot of the work
+needs to be shifted from what used to be
+sales
+to now into marketing because of how
+buyers want to buy in the access of
+information and so we need marketing to
+take control of way more of the journey
+than getting someone to download an
+ebook so sales teams can chase them
+around
+we need marketing to move buying
+processes at scale so that buyers are
+coming to your website or calling you or
+however they want to get in touch with
+you and saying i'd love to talk to one
+of your salespeople about buying this
+stuff right now can i book a meeting now
+so instead of us
+cold calling people saying hey could you
+have a meeting with us here's a 200 gift
+card here's this can we have a meeting
+what do you need to do in marketing to
+to educate people so that they come and
+ask you for the meeting and then when
+they ask you for the meeting
+you win those meetings i don't know like
+right now from first call to close one
+we win them at 12
+actually no that's raw conversions from
+first meeting to close one we win them
+at 36 percent
+and so
+that's the efficiency that you could get
+to if you went to this model right so
+companies choose instead to go high
+volume low efficiency which requires a
+dramatic headcount investment to support
+and a dramatic marketing expense to
+support
+as opposed and then if you had
+conversion rates to close one that were
+10
+50 i've seen 50 or 80 times better
+in this model yeah you have less leads
+conversion rates are way better you need
+less sales people overall because the
+sales people are way more productive and
+they close at a way better rate they get
+paid more they stay longer you can hire
+more talented people
+and so the idea of scaling sales the way
+that companies have done it in the past
+i think is
+over
+there's a
+question from dave graham ceo cmap
+software is he likes the idea of demand
+generation rather than lead generation
+on your website under digital marketing
+execution you mentioned your demand
+acceleration framework could you explain
+what's involved in that
+yeah totally so
+inside of the demand
+acceleration framework there are a
+couple of
+requirements in order to kind of like
+take this on the requirements are that
+you have a repeatable sales process that
+can move people from interested to close
+one that
+people already come to your website and
+say hey i'd love to buy this stuff and
+then they actually buy
+those are probably the two main ones and
+then from there
+you're looking at where is you can
+reverse engineer buyer journeys that end
+up in revenue if you have basic
+marketing rev ups set up
+and so you can look and see okay when
+the people that actually buy
+come through these couple of paths
+there's not that many to be honest if
+you look at the big groups there's a big
+group of that will be they come to your
+website and say hey i want to buy if
+you're early stage there's probably
+people that answer
+coal cold outbound emails those would
+probably be two of the main ones
+and then you can look back at what's
+happening so i if you look at just the
+marketing side and this happens at
+100 million ar sas companies too they
+just don't look at it this way
+is that people will come through cert
+buyers will come through certain
+channels and then they will end up
+asking doing a high intent conversion
+which is either like a drift chat that
+books a meeting or a forum phil asking
+for a demo or pricing or something like
+that
+and they'll only come from a couple of
+places which are typically google search
+paid or organic direct traffic
+potentially referral sources like review
+sites
+the reason be that they come from those
+channels and they're attributed that way
+is not because those channels are what's
+driving all of the impact for you it's
+not those are the places where buyers
+pass through when they're ready to buy
+and so you have a
+like basically a fun i hate calling a
+funnel but you basically have a funnel
+to know where which pass people take in
+order that actually become customers and
+then our job as marketers is to figure
+out why do people get to those places
+when they're ready to buy why do they go
+there it's because that's what they want
+to do when they check out so what are
+the steps that happen what are the 10
+steps that happen before they get there
+they talk to peers they probably heard
+about it at an event they
+talked about it internally maybe some
+content was being shared in a slack
+channel
+maybe they heard like people talking
+about it right so there's a million
+little touch points that are definitely
+not getting measured that you can start
+to understand
+so anyway i got into a lot of the
+details there step one reverse engineer
+where the revenue actually comes from
+because that's where you're going to
+optimize from there
+so once you do that then it's trying to
+figure out where are
+the where are the i call it dark social
+but where are the triggers that you're
+not able to measure right now that are
+actually driving people to those points
+some of those things right now for us
+i'll just talk through our business is
+social networks podcasts communities and
+word of mouth
+and then from there
+how do you create a strategy
+that accelerates those things happening
+the
+the people that are coming through the
+podcast the people that are coming
+through social word of mouth referrals
+communities how do you get more people
+to be talking about you in those places
+and then from there you can figure out
+how to do it we help companies do it
+through paid we also advise on how
+companies could could get it done
+organic
+but we use paid
+in a much different way than most most
+companies do is in the question most
+companies use it doesn't matter what
+channel paid is only lead gen because
+i'm spending money i want to get a 50
+lead
+who cares but if you actually look at
+the efficiency of those leads
+becoming customers and calculate cac
+especially on things like linkedin ads
+or other contents indication other
+places like that it's just not good
+there's much better ways to drive better
+marketing roi there
+and so that's like a
+high level about some of the things that
+we we look for
+and you mentioned dark social there so i
+think um i don't know if you coined the
+the term i i certainly hadn't heard
+about it before uh uh before i heard you
+speak about it um but
+again you sort of touched on it but
+maybe for the members and for those that
+are listening just to
+a few more insights so this is like
+having a podcast
+getting engaged with communities you
+know trying to speaking at conferences
+things like that this is what you
+classify as dark social yeah so
+i i won't pretend to take credit for
+this although the i i think that our
+definition is much stronger so this has
+been something that's been going around
+since the early 2010s
+but it was only focused on
+direct messages inside of social and i
+think that this continues to evolve into
+a place
+where it's significantly more robust
+than that and i can go through it so the
+reality of the situation right now is
+that b2b buyers trust their peers more
+than anybody else they always have but
+now they have direct access to all of
+them through things like communities
+social networks other things like that
+if you remember yourself as a b2b
+professional five years ago
+you'll you'll remember that you didn't
+spend this much time with your peers
+like you do right now not even close
+i didn't know that many other b2b
+marketers that i could go reach out to
+and say hey what are you using to for
+tech for this how are you solving this
+problem i didn't even know how to find
+people like that
+and so there's been a major shift
+in where people get information because
+of this fact before they would go to
+search and they would search in google
+now they go and ask people they still
+make the search but they do it in a
+different way in a community or a social
+network or things like that where they
+get 20 answers from people that they
+trust
+and so
+dark social is purely defined dark
+meaning that there's attribution is not
+tracking it and it's not creating intent
+data out of it
+social meaning it's all driven through
+word of mouth that's being scaled
+through the internet
+and so places that would happen
+communities
+so revenue collective dave gerhart's
+facebook group
+the like peak community any of those
+things
+social networks like linkedin or
+instagram content platforms like youtube
+or
+spotify or others
+events and meetups like this one
+or the you know cmo
+meetup for private equity or vcs firms
+or any of the other ones that happen
+like this where
+i could shout out 10 tech tools right
+now and there's no tracking around that
+would drive it would probably drive a
+big impact for whatever business i
+shouted out but that wouldn't be tracked
+and so and then there's direct word of
+mouth which can come in a ton of
+different ways direct messages on social
+slack
+slack conversations texts phone calls
+zooms any of the other ways you can
+communicate directly with your peers
+and then the final one would be internal
+slack communication
+where an example of that is that i know
+that my when i post on linkedin
+somewhere between 20 depending on the
+how
+how the post does and how it's received
+somewhere between 20 and 100 times
+that post will get shared inside of
+internal company slack channels with
+teams
+which means that somebody from this
+company it could be a cmo that's giving
+it to their team it could be a marketing
+manager that's giving it to the ex
+executives takes my content
+and puts it and gives it directly to
+every decision maker inside of the
+company
+no tracking the most probably the most
+valuable thing that could ever happen in
+a b2b marketing process no tracking
+around it
+and so
+i'm trying to help people understand
+because especially not even especially
+across the board early stage growth you
+know it doesn't it doesn't really matter
+companies are obsessed with attribution
+and it's really killing their marketing
+it's killing their ability to help
+customers it's it's stunting the way
+that marketers are able to innovate and
+do things so you see a
+because of the reliance on attribution
+and the reliance on technology you see a
+very cookie cutter approach to go to
+market that just needs to stop
+yeah we we obviously see that a lot uh
+given that part of our businesses
+events and uh trade show and selling
+sponsorship and you know we'll be
+speaking to
+you know uh heads of uh marketing or
+event marketing
+that will only make decisions based on
+really kind of seeing uh that
+their roi and you know how many mqls and
+sqls they'll they'll get from this
+particular sponsorship which i totally
+understand but we also really roi though
+yeah right exactly modifying roi of mql
+is the
+is the facade here yeah exactly so
+they're measuring it and and that that's
+how they're kind of trained or that
+that's their their thought process but
+we do see some other partners that and
+i've seen some like chart mogul just
+came back from saster and they wrote a
+nice post and they were talking about
+getting the team there and speaking to
+customers and you know other things just
+that you can
+get the roi from you know sponsoring an
+event
+so definitely we do we see that you know
+ourselves
+just a quick a quick point on that like
+for whatever reason it might be the
+demand waterfall from earlier it might
+be how
+ad tech platforms have pushed it it
+might be growing up in google search but
+for whatever reason
+b2b executives and marketers measure the
+success and the roi
+of their marketing on lead generation
+not revenue generation
+and so you see people back there that
+continue to like have high five about
+how many mqls they get that they got
+them for 39 this quarter instead of 44
+and never look at whether or not they
+convert any better yeah they got them
+for cheaper but the conversion rate
+drops by a little bit and then it's like
+pretty much net net and so we need to
+shift because of a lot of the
+performance marketing started in
+e-commerce it made sense it was direct
+response i can i can get you to buy the
+60 thing straight away when it's
+multi-stakeholder enterprise sas it
+doesn't work like that nobody's going to
+click and add cold go to your website
+and give you thirty thousand dollars and
+so you need to have this layer in the
+middle where it actually goes through a
+human and when it moves through a human
+this is a backup because this is part of
+my manufacturing experience i worked on
+process optimization and manufacturing
+where we were making millions of parts
+every year
+and depending on how you ordered the
+parts of the process and how the
+suppliers delivered the parts and
+whether or not you had a right inventory
+it could completely change the
+efficiency of the business and the
+overall gross margin of the business
+and so
+i look at how we generate revenue as
+executives and companies in the exact
+same way we have it's a one it's a big
+manufacturing facility that's right for
+process optimization
+where the actual manufacturing is what
+your sales reps do
+sdrs and aes inside of a factory trying
+to put together widgets so that they can
+go out the door and be sold aka a
+customer
+and what comes into the factory is leads
+and those leads come from a ton of
+different suppliers
+and so you have all these suppliers
+coming through and you have all these
+leads and then they're coming through
+and then the sdrs are working on some of
+them and then they throw them away and
+all that time was wasted
+and then they come in and the sdr is
+working on some and then they get to an
+ae and then the ae throws them away and
+all that time was wasted and then you do
+that scale over and over and over again
+and if that happened and you were a
+manufacturing facility like toyota
+or something like that the first thing
+that you would do is you would run a
+supplier quality analysis
+and you would look at which suppliers
+are delivering me good parts that become
+sellable
+and which ones aren't
+and when you start to look at that you'd
+see that there's only two or three good
+suppliers and so that's a way to look at
+it and then you can figure out how do
+you make that and then if you chose the
+right suppliers maybe your sales cycle
+gets shorter maybe your win rates get
+higher maybe you need less head count
+you can completely change the overall
+the overall system i'm not sure how i
+got in that tangent but i hope it was
+valuable for some people
+well definitely um
+this might
+tag on a little bit to the dark social
+stuff but uh valentin
+huang from harvester mentions
+or us b2b sas buyers are flooded with
+linkedin posts blog posts and webinars
+which new types of content and channels
+would you bet on for the future
+this is a
+the the way that you're looking at it i
+think you should shift your perspective
+bw buyers aren't flooded with linkedin
+post blog posts and webinars they're
+flooded with bad
+linkedin posts
+blog posts and webinars
+the and so it's not the channel's fault
+it's the content's fault
+and so when you think about this it's
+really about adjusting your strategy we
+have we have a hundred people that show
+up to our webinars every week for the
+past 83 weeks it's not flooded we have
+for our live events we bring on with
+people we have 500 people show up
+people read my linkedin posts every day
+we don't i'm not i'm not a big blogger
+because i just think there's better ways
+to spend my time but if we broke blogs
+i'm sure people would read them
+and so the key
+is like i mentioned understanding your
+customers very deeply understanding
+where they spend their time and then
+creating stuff that they actually want
+and so what companies do is they create
+stuff that works that helps them
+not what their buyer wants and so if
+you're not if you think that it's
+flooded it's probably a strategy issue
+it's not it's not an actual distribution
+channel issue the nu the the top three
+places of the b2b company to market
+right now are linked in linkedin
+podcasts and doing a lot of that live
+virtual or hybrid events
+and so that's where i would
+that's where i would focus and then you
+need to figure out the details and the
+nuances for how it works for your buyer
+back to our our own dg dave graham asked
+another question
+are your paid ads more intent focused to
+attract people who are looking for
+specific type of product functionality
+eg scheduling software rather than ads
+that drive people to ebooks and other
+content eg a guide on how to be a
+scheduling ninja
+so
+how do i how do i think about answering
+this like it's it's i'm trying to figure
+out how to give you enough background so
+that you understand where i'm coming
+from because it's not like a very direct
+answer here because the entire strategy
+is different
+what you're asking here feels like a lot
+like which which route should i go to do
+direct response marketing
+and
+we don't we do almost no direct response
+marketing in paid social
+and so um if you look at scm it's only
+intent focus and it's only high intent
+focused i'm looking for people that
+search with words like i want to buy
+this software i want to know the price i
+want to like i'm comparing this vendor
+with this vendor and that's the only
+things that i'm looking for in search
+like the intent is clear there
+and i'm driving them i'm only looking
+for people that are ready to buy and
+want to do that i don't spend any time
+on high volume low intent keywords on
+google because i think it's highly in a
+fit cost and efficient
+and then when you look at social
+there's no real in there's no real
+declared intent from the buyer they're
+not searching something that would tell
+you whether or not to put your ad there
+and so when i think about this it's
+about how do we educate buyers in the
+places where they are
+so that they
+understand the problems that exist right
+so let me back up a little bit even more
+it's like
+if you have a product that people get
+value from and you know that you should
+look at what are the things that your
+customers believe
+versus the things that you're the people
+that aren't your customers and there
+will be gaps in the beliefs of what
+those people have and then your job as a
+marketer and a ceo is to close the gap
+so that the people that are not using
+your product start over time to believe
+the things that the people that do use
+your product believe
+it's just pure pure community like
+understanding customers and then
+communicating effectively with them and
+so we use paid social which i think is
+the number one driver in in b2b right
+now when used appropriately
+to guarantee delivery to target accounts
+and target buyers
+so that they understand those pain
+points
+the features the so they understand that
+i'll walk through them individually
+the pain points so that when they are
+inside of their business they are more
+likely to see the the problems in their
+business that we're talking about
+because they have awareness to them
+when we talk about the features so that
+over time subconsciously when they just
+when they start to think about that
+they're going to buy it they spec in
+features that we have that are
+differentiated that lock other people
+out
+we can commu so we and then we can
+basically market the category from there
+and so
+and when you market the category you're
+viewed as the category leader and so for
+instance for us right now like we're
+just we're just telling people that
+there's a new way to do demand gen and
+they should think about hopping on and
+hear all the details why and you can go
+and check the data inside of your
+business and you'll see the same things
+that we see
+and then if they get on board that
+there's a change that they want to make
+we're the only option
+hopefully that answer your question uh
+dave and uh justin who i know is a big
+fan of yours uh chris justin half penny
+seo caddify
+he asks for a podcast or other content
+does chris think it's better to
+concentrate on tactical i.e detailed
+advice or education
+rather than high-level conversations
+articles at the strategy level
+the the answer is both here right like i
+talk very
+i'm a perfect example here i go in the
+details and talk about like
+how to bid on facebook ads
+right and then i'm i'm way up talking
+about go to market strategy and why cro
+should think about doing things
+differently the blend is both
+i think that companies try and
+um
+they
+don't market to a department they market
+to an executive
+and so their content strategy gets
+driven around that right and what i've
+learned is that
+the manager level employees that try
+some of the things that i'm talking
+about and then have success with them
+and then
+communicate the value and the success of
+what they've already done on their own
+based on my content to the cmo
+but that's a great lead-in for the cmo
+to come and talk to us
+and so we
+like other companies i see are like oh
+it's a manager level employee i would
+never want to talk to them i just think
+it's the complete wrong way of looking
+at it
+so from a from a podcast standpoint the
+answer is
+both most likely
+thanks
+stefan dubois here we're back on sort of
+dark social he says dark social equals
+private communities groups events word
+of mouth i'm convinced that
+conversations in these channels drive
+sales decisions but
+for a small sas company with three
+people in the marketing department how
+should we organize ourselves to make
+meaningful contributions to all these
+dark channels this feels like a lot of
+manual work
+i'm laughing because of the
+the comment on a lot of manual work
+right because everyone just wants to
+automate everything
+they want to just push a button and have
+everything happen and have the revenue
+come in and
+everything's going good
+which is i think what has led to a lot
+of non-customer-centric
+marketing and sales
+is the is the
+reliance on automation and the and the
+lack of
+like human touch i guess
+and so
+the short answer is here is that you
+shouldn't pick all of them you should
+pick one
+so initially for us i picked linkedin we
+didn't mark it on any other channel
+besides linkedin for the first almost 12
+months that we were in business
+it was just at that point we had one
+employee it was me
+we didn't then 12 months later we had
+four
+total employees when we started up or
+maybe five when we started a podcast
+but the fir that first wave was just it
+was me on linkedin with nobody else
+so if you got three employees
+and you don't have enough funding to
+hire people and you got to figure out
+something that when you can't don't have
+money to run ads
+and
+you might have one sales person or
+you're doing maybe you are the person
+that's doing both marketing and sales
+it's deciding how do you want to
+allocate that time for the biggest
+impact and i think that understanding
+buyers and creating content on places
+that have high organic reach
+is the best place the best way to do it
+so pick one most most likely linkedin
+but i could be wrong there could be a
+facebook group or something depending
+like you're selling to
+real estate professionals or something
+like that a facebook group would
+probably be a better place to be but
+yeah don't don't try and do all of them
+when i when i talk about dark social and
+this is something i don't think i've
+clarified well enough and i don't talk
+about enough
+is that it's not necessarily about being
+in all of the communities and then using
+the community as a way to post content
+or to engage or to
+to
+see what's happening even
+like i don't i don't do that but what i
+know is i know that it's happening
+and i know that when i produce content
+i know that people will go into
+communities and share it or talk about
+it or ask if someone's used my company
+before and so it's just it's not about
+necessarily being in the channel and
+using it it's about being aware that
+that's how people make decisions now
+so it ties into
+you're creating valuable content for
+free
+people are consuming that content
+getting value out of it and then they're
+sharing it
+in these communities but you're as you
+said you're not
+actively engaging in there and
+responding to people's posts within
+within communities itself because that
+that feels like a lot of work
+doing that as well yeah i mean i i reply
+to as many comments as i can
+which typically is probably between 50
+and 100 responses a day
+and i'm busy so i know that people can
+do this it's just whether or not you're
+committed and what else you spend your
+time on i've been doing this for two and
+a half three years i'm positive that
+it's the best thing that a
+a commercial ceo as we look at the
+definitions i made earlier commercial
+ceo it's the number one thing that you
+could do ever
+go look at the companies that are
+growing super fast gravy refined labs
+gong other companies that a lot of
+people know and like it's because their
+ceo and other people on their team are
+active in these places
+yeah it's interesting actually because
+as you talk about it sometimes and
+certainly speak for myself you see
+these ceos that are either maybe they're
+on one channel they're constantly on
+twitter or they're constantly on
+linkedin and you think as a ceo how do
+they have time to be constantly
+on twitter but obviously they're
+optimizing for efficiency there and it
+is working for them because they're
+building out an audience and perhaps we
+need to change our mindset
+around that thinking well if we're busy
+we can't be spending
+time just being on you know a social
+channel all the time
+yeah like when i was built
+when i was uh getting ready to start
+trying to acquire customers i think we
+had two customers that i got through
+referrals and my network and then after
+that
+it was
+how are we going to get more customers
+we can cold
+email people i can spend my time cold
+calling people because i don't have any
+employees it's just me so i can cold
+call people i can send emails i could
+spend time on social networks
+i could do you know go door-to-door and
+knock on people's doors in boston i can
+all these things i can do what is the
+most effective use of my time to get a
+customer
+and
+this is the way it just feels feels
+really obvious to me
+what do you what are your thoughts
+stefan says make sense and and thanks
+for that uh answer there
+around building brand and is is this
+really tied into everything that you've
+been been saying like from the dark
+social stuff or you're creating the the
+the content value
+because my question was gonna be about
+like
+when do you start building brand how do
+you how do you go about it what sort of
+things could early stage sas founders be
+doing to build the brand of their
+company
+i think that
+you need to market the movements a lot
+of people call it a category i think
+that movement is a good way to look at
+it too
+that's what you're marketing not the
+company
+and so if you look at my
+our behavior we're marketing about where
+it's funny we're marketing about where
+the where it's where the world of
+marketing is going
+and then people have a clear choice they
+either they either see the world the
+same way and they're gonna get on
+because we're the one that's talking
+about it and we're the one that's
+actually focused on helping people move
+forward there
+or they're not
+and so the as as early as possible is
+the is the answer because then when
+people
+start
+when people start moving across the
+movement
+they're you basically have an audience
+of people that believe in the same
+things as you do that align with the
+value proposition of your product
+and so
+i don't
+it's tough i'm i'm trying to change the
+the
+the terminology around brand because i
+think that people
+have used brand as a way to
+not like marketers have used brand as a
+way to not be accountable to driving
+results i think that people have a bad
+stigma about it because it's perceived
+as not driving roi
+and so
+and and the the real reason that people
+will
+will join you on that journey is because
+they believe in the same things that you
+believe not because of your logo or
+your tone or things like that
+we got another question from justin half
+penny there so in in the new demand gen
+world is there still a place for super
+focused abm outreach especially in the
+early stages where you have no network
+and case studies
+certainly you can go you can go that
+direction
+there's
+the easiest way to say this is there's a
+there's a lot of ways to win right like
+i've i paved one path that i think is
+has the most
+the the drivers to create the most
+sustainable fast-growing long-term
+business if executed appropriately and i
+truly believe that and i think that i'm
+demonstrating that as we continue to
+accelerate growth here
+but there's a lot of ways to win there's
+plenty of companies that are out there
+with 12 sales people no marketers cold
+calling people growing and raising
+enough money to keep going so
+when you think about
+like where is there a place is there a
+place for this it's probably yes it's
+just about what percentage of it of your
+budget and time
+go to that as an organization
+is it 90
+is it 10
+is it somewhere in the middle
+and then trying to
+to
+to
+work through that right so for our
+company
+at the moment there's probably around 10
+000 companies that we could sell to
+and at 10 000 companies
+i don't think that we need a named
+account or super focused abm strategy
+because we're just gonna be like it's
+weird i'm trying to figure out how to
+explain this
+if i had
+if 12 months ago you said write down
+like write down the list of the logos
+that you're going to go out and acquire
+and make your list
+zero of the companies that are our
+customers right now would be on the list
+and so i think companies do a super
+targeted focus and then don't get any of
+those customers while they miss 99 of
+the market that they could have been
+marketing to if they had taken a
+different approach and they would have
+gotten customers that way um so i think
+there's some type of blend but i would
+be more heavy to like i mentioned before
+i'd be more heavy to marketing than that
+you mentioned earlier
+that
+refined labs
+doesn't really have any competitors
+a lot of our
+i guess kind of members and
+even like ourselves we have competitors
+right
+how much time
+do you think that we should be spending
+doing competitive research for let's say
+like a marketing perspective
+if
+if if any
+and or should we just be more focused on
+our own kind of strategies what is your
+view on the the benefits of competitor
+research and that market analysis
+i find almost zero value in these
+activities i'll tell you why and i'll
+tell you a better way to do it
+if you're analyzing your competitors
+then by definition you're behind them
+because they've already
+done some research sat in a boardroom
+made decisions started executing to a
+place where you could actually see it
+from the outside
+which could have been 6 12
+more months of time
+where they've gone through that process
+to do that and then you're going to try
+and like follow them from behind
+the second thing is who knows whether or
+not what they're doing is correct
+right and so
+the way and i'll offer the alternative
+because in this way is just
+100 better
+is if you talk to customers they will
+tell you everything about what's missing
+in the market they'll tell you about the
+prices and what they think about them of
+competitors they'll tell you who they
+like who they don't why
+and as you understand that your
+customers will tell you exactly so
+three years ago or whenever i started
+the company two and a half years ago we
+had a bunch of competitors we were some
+commodity marketing agency and over the
+past two and a half years we've been
+able to through deeply understanding
+what's going on in a specific target of
+business
+create a product that doesn't have any
+competitors
+and so that's the the path maybe
+initially because it's early and you
+have a you know base set of tech that
+you do have competitors there's probably
+bigger ones but if you chose the right
+customer and you followed what customers
+needed over time you would build
+something that is that doesn't have
+competition
+awesome
+well i think we've probably got time for
+at least one more question from
+the audience
+and i guess kind of like if we look at
+your
+strategy
+for the next 12 months chris as you
+continue to build the company
+is the marketing still going to be
+focused very much on
+what what you're doing currently are you
+looking at adapting that or like
+the next 12 months will it be just i
+guess kind of what's working
+at the time would you like i guess how
+do you know what's happening in six
+months time right
+yeah
+so from the outside you mentioned at the
+beginning from the outside a lot of the
+people will see
+that we're building a marketing agency
+they don't see is that we're actually
+building a strategy and research firm
+and the reason that we have the best
+strategy in research is because we
+actually execute the strategies on 50
+companies simultaneously right now
+and so that leads itself to research
+products different things like that that
+we will we're moving through in in
+alphas and betas and we're going to
+launch in the future and become a
+blended cert product and service company
+which will be able to allow us to
+completely change our overall go to
+market strategy
+and so that's kind of like what's next
+for us if you look at just the nuts and
+bolts of the marketing the things that
+we're going to add next year when we
+have a true product is we'll add
+significant amounts of paid we'll
+leverage our incredibly talented
+creative resources
+to communicate those messages to people
+in the places where they pay attention
+we know that they work because we do it
+on 50 sas companies right now and we
+measure the results against revenue
+and so we'll add we'll add more paid
+into the mix right now it's been a
+little bit more organic because i just
+don't find that selling services through
+paid is a is effective
+and
+but the core mix and then the last thing
+is i mentioned
+i didn't mention this but i talk about
+it a lot is when you start to get
+marketing to work you can start playing
+offense and so most companies play
+defense in marketing they're like they
+only think about doing something
+different in marketing when they miss
+their revenue targets or whether their
+sales team complains or when their cmo
+gets fired and they're like oh now we
+got to figure out what's going on in
+marketing
+if you thought about it a different way
+and you started to get things to work
+and you start having momentum then you
+can go and it's not even placing bets
+it's it's just doing things that other
+people don't think are are realistic or
+smart right so while i was building on
+linkedin three years ago
+other people were like what are you
+doing bro like go cold call you gotta
+you gotta build a sales team and cold
+call people you're never gonna get
+customers on linkedin and i was like
+okay we'll see
+and so and but now we have linkedin and
+a podcast in events and we keep scaling
+that out the top level content is the
+same i do the same amount of work i
+invest the same amount of time but
+underneath there are resources now that
+are pat that are good now we're doing a
+daily video on youtube
+and we're doing daily or multiple times
+per day posts on tick tock
+and companies look at that and they're
+like what are you doing on tick tock and
+i'm like
+the the reason is because we're five or
+six steps ahead of you you're still
+writing blogs
+and so the the point here is that as you
+start to build
+you can you can you're you move further
+and further ahead of where your
+competitors can be which creates a
+massive competitive advantage and
+ultimate scalability in a way that
+doesn't work with paid media
+that doesn't work with scaling sales
+it's just uh yeah it's really incredible
+stuff
+yeah i mean just on the uh
+tick tock
+i've started
+going on there as a user but there's a
+lot of amazing content on there and
+yesterday i had a podcast
+call uh with a well-known ceo who i
+asked about tick tock and he said well
+you know if i want to do dance videos
+i'll go i'll go on tick tock but
+actually
+i think there there isn't that a great
+uh perception as to what it is
+the real value of it uh so as i'm losing
+my voice here
+but i think i think it could be quite an
+exciting channel because the content
+that i'm consuming and the way that you
+consume it on tick-tock is quite new and
+it it's like in a very short period of
+time but you get a lot of value on it so
+yeah and and it's a great a great
+channel if you already
+can produce content that you're the
+people that you're going after want
+i wouldn't i wouldn't go in there as a
+b2b company and make tick tock my first
+channel
+um but but yeah as you start to figure
+it out it becomes more of a
+of optimizing for the distribution
+channel because i already know i already
+know people like the content now it's
+just going to figure out how do i make
+the content work on youtube how do i
+make the content work here
+i did say one final question there are
+two ones which maybe we can make kind of
+quick so we got
+justin uh half penny again and said if
+chris was starting a sas company today
+i take his main advice is get to know
+your customers
+is there anything else he would add or
+start with
+and so when i say get to know your
+customers when i say customer it means
+market
+so not just like not just the people
+that pay you money it's the market and
+then when you look in the market it's
+not just getting to know them it's
+thinking strategically and segmenting
+them out
+and so when i think about the way to
+start your company it's segmentation
+targeting positioning there's a bunch of
+people that we can go after right so
+people just pick like
+we're going to go after companies and
+financial services more than 500
+employees
+but if you looked at that and you and
+you looked deeper into it and you got to
+know people you would understand that
+there's there's segmentation levels that
+don't that aren't firmographic data
+about how many employees or what
+industry they're in or things like that
+that are actually the drivers of whether
+or not people are good for your product
+and so so a couple examples of that is
+when we were selling into senior living
+there are basically three tiers of
+senior living based on like the
+condition and the health of the people
+that live there
+so one of them is independent living
+another one is assisted living another
+one is basically when
+i think it's called memory care when
+treating patients with dementia
+and we were trying to sell to all three
+for our product but if you and then when
+i went out and taught and a majority of
+the market was in independent living
+so that's the biggest tam it's the
+biggest opportunity
+things like that and then you go out and
+talk to people and you s and you see i
+look in the business data it's like most
+of our customers are in memory care i
+know it's only 20 of the market i'm
+going to go and investigate that and
+understand why
+then you go and see and then it's like
+because the people that are in here have
+a specific condition that your product
+treats very well that people in these
+places don't have
+and so if you're just targeting senior
+living
+you're you actually don't tailor the
+message the right way
+you don't target the right people and
+your sales team's going in the wrong
+direction so there's a the segmentation
+is the number one thing that i can
+communicate here is to figure out who is
+your exact customer not not something
+surface level like employee size or
+industry
+and then when you can really get in
+there then you start to
+position and message differently too
+thanks hopefully that answers that
+justin and the final question
+from stefan here and so do you have
+other examples besides gong perhaps some
+smaller companies uh who execute the
+marketing you recommend very well
+i think that you should
+uh look at what we do and then and then
+just adapt it for what your market is i
+could give you another company but we i
+think we really are the best at
+executing the strategy and we're about
+60 employees right now
+and so i would look at that and we've
+been
+there's more scale to it and things like
+that but we've been doing the same thing
+since when it was just one employee
+and so i would recommend
+i would recommend looking there and
+trying to reverse engineer the strategy
+mainly on linkedin in a podcast because
+those are probably the two starting
+points and then
+once you start to get that rolling then
+you can start to figure out
+youtube and other places
+awesome well this is a great place to to
+end uh today sas.founder a member live
+workshop chris really want to thank you
+for uh taking out the time uh today to
+answer these questions from
+from our members uh we really appreciate
+it uh you know great getting to have
+this opportunity to do this live with
+yourself
+if everyone can make uh
+you know yourself
+known in the in the chat and thank chris
+that would be fantastic
+and uh yeah looking forward to uh
+listening to more uh content uh in the
+future and hopefully getting you to uh
+the sas top conferences next year maybe
+both virtual and in in dublin uh as well
+would be uh would be great cool yeah
+that'd be great thanks everyone i
+appreciate i appreciate the questions
+great too great to see you here
+[Music]
+you

@@ -1,0 +1,881 @@
+# Subscription / SaaS Financial Model Tutorial
+# Channel: Slidebean
+# Video ID: N4Q-Rj0qqeg
+# URL: https://www.youtube.com/watch?v=N4Q-Rj0qqeg
+========================================================================
+
+hey guys uh so in this video i'm going
+to show you how to project your future
+revenue expectations for a subscription
+business the art of projecting your
+company financials or your company
+performance towards the future is
+key in the fundraising process in the
+end you want to come up to your
+investors with expectations that are not
+completely crazy so that they'll dismiss
+them right away but also not too
+conservative so that your business is
+not exciting enough
+so it's it's a balance of exciting
+enough
+yes but also a balance of reality and
+and to us
+in the financial models that we help our
+customers make
+the key to that is always driving the
+conversion and the revenue based on your
+spend either on your sales team or your
+marketing team so it's the marketing
+and the sales that drive conversions i
+see a big mistake a lot of companies
+make when they just estimate
+the projections or the or the future
+customers just based on
+an arbitrary number that they come up
+with we actually encourage you to focus
+on
+on figuring out what's your cost of
+acquisition how much are you going to
+pay to acquire a customer how many new
+customers are you going to get based on
+how much you're going to spend and
+that's the
+that the essence of what we try to build
+here so the sheet that i'm going to be
+using for these projections is our
+subscription business financial model
+sheet
+uh it's available for download on our
+website i'm going to leave a link in the
+description
+so let's get started so if you've never
+played with a financial model before
+we've made a pretty thorough tutorial on
+how a financial model works
+that video you should watch before you
+watch this one i'm going to link it in
+the description as well
+but now let's get started with the
+projections and the revenue which are
+the sheets that are specific to this sas
+business the rest of the sheets are
+pretty much standardized
+between all the models and they behave
+pretty similarly okay so
+the first and foremost uh you want to
+understand is
+what's going to drive your revenue and
+there are three business models that a
+subscription business might have uh one
+is self-service subscription so that
+means somebody comes into your website
+they log in they activate your account
+without any
+sales required so they just come in sign
+up and that's that
+you can have some automated stuff going
+on some automated email drip campaign
+but the point is there are no sales
+people involved in this process
+uh next up is inbound sales so that's
+when you collect
+leads maybe schedule a demo sort of
+thing um
+you don't have the pricing on the
+website people can't sign up unless they
+talk to somebody on your team
+so inbound sales they come in they
+become leads and then somebody from your
+sales team
+manages those leads and tries to convert
+them move them down the funnel
+and then last but not least outbound
+sales that's the model where
+you have business development or sales
+outbound sales people however you want
+to call them
+and they're actively pursuing these
+partnerships these sales these customers
+so that may be
+via cold emails that could be just
+networking that could be
+attending events but the point is human
+beings are the ones in charge of driving
+this revenue
+so all these three models you know the
+end result the end product the end
+service may be
+a subscription business but the way
+customers come in is vastly
+different i think that few companies are
+going to be using all three of them
+normally a company is going to use one
+or maybe two but probably not three
+unless they're
+they're a gigantic company with a
+product suite that sells two different
+sizes of business another important
+thing is pricing so
+for example on self-service
+subscriptions uh you know pricing is
+usually in the 100
+200 month range uh inbound sales since
+you need to support that team and and
+the
+companies that you're targeting are
+probably bigger than those uh
+deals and those uh products or services
+might be charging
+a thousand dollars a month uh it could
+be a
+you know broad estimate and then in
+add-on sales that
+varies even more you know that you could
+be selling a product that's a hundred
+thousand dollars a year
+via outbound sales and that that's still
+expected
+um so we're going to break down each one
+of them in a second and tell you how how
+they behave
+um okay so let's start with self-servers
+subscriptions
+now the first thing here is what drives
+traffic for sole service uh
+mainly it's it's paid marketing so your
+your paid ads that you
+use to bring people to your site or
+organic traffic but organic traffic is
+kind of a global setting here it affects
+both the
+self-service subscriptions and the
+inbound sales so that's why it's outside
+of those so let's look at organic
+traffic
+uh the way this works is you're gonna
+have a brand awareness budget so that's
+the budget that you spend
+to drive that organic traffic that may
+be your social media agency that may be
+brand awareness ads it's content that
+you just put out there
+to get people to your brand that could
+be seo
+so part of that is going to be your team
+and part of that is going to be an extra
+budget
+and this model lets you quickly estimate
+how much you want to spend so right now
+we could say that we're going to start
+spending
+i don't know maybe five hundred dollars
+in that and we're gonna quickly scale
+this maybe
+fifteen hundred dollars a month all the
+way to a maximum of twenty thousand
+now an important note here is brandon
+the random awareness budget
+is not connected to the brand awareness
+or the organic traffic success
+why because those are usually
+disconnected for example you may have
+one pr person who's a rock star and gets
+you featured in the press
+twice a month and and you're driving a
+lot of organic traffic because of that
+um or on the other hand you may have a
+huge team doing content
+and they're still figuring out how to
+get your website to rank in seo so it's
+going to be
+very disconnected one from the other
+so you can literally set this budget to
+zero and you can literally assume that
+you're going to have nobody working on
+your
+organic traffic that be unrealistic but
+the financial model will allow it
+[Music]
+okay so then you have a start date for
+the for the organic stuff let's say that
+we're going to start this
+uh in a year let's say that june 2021
+and then how much traffic are you going
+to get when you launch or when you start
+these efforts organic traffic let's say
+they're going to get 500 visits
+a month and that's going to grow 10
+percent month or month all the way to a
+maximum of 10 000.
+now this number also varies a lot in in
+you know for example slide bean has
+around 300
+000 visits per month on our website and
+a small fraction of them convert to a
+paid account
+why because we we have a lot of content
+out there people are reading the content
+and subscribing to one channel or the
+other
+so the conversion rate from the total
+traffic to to paid is small
+whereas a business that just ranks
+really well for a very specific search
+and they rank on that search organically
+the conversion rate is probably going to
+be i don't know in the double digits 10
+20
+uh to a paid account if it's a product
+that people are looking for
+and most of the traffic comes directly
+from people finding that product so
+having a blog is is going to have
+tremendous impact on how much traffic
+you get but
+that means also that uh the number of
+the percentage of traffic that converts
+is going to be smaller
+so you can balance that out depending on
+your specific business
+okay so now let's get to self-service
+subscriptions and enable this
+um all right so when are you we have
+some variables here that we want to set
+up
+before we look at the revenue sheet so
+we want to say when are we going to
+launch this
+i want to say let's launch it in um
+march 2021. what's the rpu so the output
+is the average revenue per account the
+average revenue per user
+so if your product let's say like slide
+bean has a bunch of seeds people can
+subscribe you know for once for for a
+single account or an add additional
+users
+what we're looking for here is the
+average number uh the average revenue
+per account so an account is
+a single account that may have multiple
+users um
+and then we can define whether that's
+going to be built monthly or annually it
+depends on your own business
+um and then we have a churn rate so the
+churn rate is the amount of retention
+the the your success of retaining these
+customers
+if you have for example 100 customers in
+one month and then you
+lose 10 of those next month you have 90.
+that means that your average turn rate
+is 90. i'm sorry
+the average retention rate is 90 your
+average churn rate is 10
+okay now that now you may define this as
+monthly or
+annually and then you can say that
+you're billing customers on an annual
+basis that means that
+the 10 retention is not monthly anymore
+now it's yearly
+uh which means that you subscribe 100
+customers in january say or march here
+and then by march 2021 you're going to
+be retaining 90 of those customers so
+notice that
+ch notice that changing monthly to
+yearly really affects how
+your lifetime value looks in the end the
+lifetime value is we're saying that
+for example in monthly we have a
+customer that's sticking around for
+10 months on average with a 10 turn rate
+that means that the average
+lifetime value for your customer is 300
+so 30 times
+uh your your 10 months um again if
+you're doing this annually
+then that translates to 10 years which
+is which is very different
+um you know these retention rates vary a
+lot
+uh a b to c company would normally aim
+at a five percent
+five percent churn rate uh on a monthly
+basis um
+but again that's going to change very
+drastically depending on the business
+so then we have organic traffic
+conversion to paid that is
+uh the amount of organic traffic that we
+talked about before that converts to a
+paid account
+and then we have paid traffic so you're
+driving traffic both via the organic
+route
+and the paid traffic round so the paid
+traffic route is very straightforward
+you pay money you have a cost of
+acquisition average cost of acquisition
+and that drives a number of conversions
+so we could start with a thousand
+dollars the first month
+again this is going to match the
+expected launch date for this
+increase that budget by two thousand
+dollars every month and get to a maximum
+of twenty five thousand dollars
+and we're going to say that your cost of
+acquisition is going to be
+99 as an example let's say that the
+average customer cost is going to be
+uh a hundred so an important math
+with with sas companies is that you
+should aim
+for a cost of acquisition that's a third
+of your lifetime value or in other words
+your lifetime value for a customer
+should be three times your cost of
+acquisition that's
+the sweet spot for sas anything bigger
+than that is great anything smaller than
+that is
+not great um so
+right now this is like a very fake
+balance we're just defining the numbers
+here but this is a balance that would be
+accurate
+100 an acquisition three hundred dollars
+for a lifetime value but let's say that
+this business is not gonna do so well at
+the beginning they're gonna start
+exploring their ads
+aren't gonna work that well um they're
+gonna start tweaking around the
+the their performance in the in the paid
+marketing stuff
+so they're going to start with 200 and
+that that cost of occupation is going to
+decrease by five dollars every month and
+then it's going to get to
+that sweet sweet spot of 100 or maybe
+even 80.
+so you're going to have great metrics
+but it's going to take you some time to
+do them that's what we're projecting
+here
+okay so let's look at how this looks in
+the revenue sheet
+so first we have the organic traffic as
+you can see
+as soon as those efforts kick in we said
+it was june we're going to have organic
+traffic coming to the website
+that's not converting it that's just the
+average traffic
+okay and then we defined two marketing
+budgets if you recall so we defined the
+brand awareness budget and that's going
+to come into the sg
+a which are the sales general and
+administrative expenses
+cheats and then we have for brand
+awareness campaigns again starting june
+we're going to have 500
+increasing by 1500 every month and then
+self-service marketing budget that
+starts in march as soon as the
+self-service product launches
+and it's a thousand dollars increasing
+by 2000 every month all the way to a
+maximum
+of 25k okay so the the
+sweet thing about these models is that
+you're
+not only projecting the revenue that
+you're gonna get you're also projecting
+the expenses that you're gonna have to
+make to get to that revenue so they're
+they're both solved in the same sheet
+it's nice
+all right so now let's look at revenue
+so we have the self-service model where
+we have a number we have a cost of
+acquisition per account the average is
+200
+that's decreasing by five bucks every
+month on average
+and then we have an expected number of
+customers added from paid traffic
+uh so that's five based on the budget
+which was a thousand
+and then that's going to increase or
+decrease as we move forward we have a
+decimal here just for tracking but we're
+going to round it down or
+round it up or down um for for the final
+number
+okay and then we have organic traffic so
+remember organic traffic isn't really
+kicking in yet it's just kicking in
+until
+june so that's when we start getting
+some conversions from that uh based on
+that 0.5
+conversion rate that we said okay so
+what we have here is that we have five
+new customers converting
+in march uh we're not losing any
+customers because
+these are the first ones and then the
+total number of customers is five next
+month
+we're adding 15 because our budget
+increased and then
+we're losing one customer that's just
+based on the churn rate which is 10
+now and then total number of customers
+is 19. and that's just going to keep
+scaling
+uh now there's going to be a point in
+which these numbers are going to look
+alike as you can see
+because the churn rate is so high uh you
+know come july 2025
+the number of new customers is pretty
+much going to match the number of lost
+customers
+that means that your revenue is going to
+stall that's the danger of churn in a
+subscription business so
+let's maybe be a little bit more
+optimistic about churn and say that we
+can get to five
+what that automatically does is it kind
+of like doubles the scale of your
+business simply because you don't have
+you lose your customers so fast um
+we really underestimated turn in the
+early stages of slide beam by the way
+okay so once we have that we have the
+new mrr which is the number of accounts
+active times the rpu the average value
+per user
+our israeli per account as a whole again
+remember that an account
+is made up of multiple accounts
+potentially an important thing is
+i don't think that you need to build one
+model for each
+plan because that's just a little bit
+overkill and it's going to lead to
+too many variables so keep it with one
+average so you know if you have
+two or three plans just bring an average
+of what people are going to pay for
+those and then just use that number here
+okay so that's uh monthly recurring
+revenue now we can have
+uh the annual model so right now it's
+it's on monthly so the annual model is
+not really doing anything but we can
+switch that
+just to show how it works and then in
+the annual model what's happening is
+instead of charging the mrr we are
+charging the mrr times 12
+because we're charging in advance we're
+not losing customers in a monthly basis
+because
+the churn rate is annual it's no longer
+monthly so we only lose customers after
+a year
+um so a year later that's when we
+actually start tracking the number of
+customers that we lose in this case
+since the trend is five percent the
+number of renewing customers is really
+is really
+the same but if we can change this and
+say your annual retention is
+80 that means that you're losing 20 of
+customers every month that's when you're
+going to start seeing that number
+decrease
+um okay so then we have neomar
+renewing mrr which is the renewals times
+12 once again
+and then that's the build cash flow so
+the cash flow is vastly different here
+where you know month one this is two
+thousand dollars here versus
+we had five and sorry
+five and uh yeah
+five customers in the monthly plan that
+was 150. again the cash flow changes a
+lot because you're billing these guys on
+an annual basis
+all right so that all
+gets tracked here like this is your kpi
+section for the revenue
+so you have your mrr your cost of
+acquisition and so on just to track like
+you can see you know three x's is is the
+ideal
+number it actually decreases at a point
+as as your
+marketing budget increases but your cost
+of acquisition hasn't
+hasn't decreased enough just yet and
+then it kind of picks back up and then
+continues to grow
+that's based on the organic traffic
+average lifetime value and so on so
+that's great uh that is the self-service
+model let's look into the next one which
+is
+the inbound sales again few companies
+have multiple models i'm gonna disable
+this one just for
+um just to keep it simple but chances
+are your business might have one or two
+but no more than that
+okay so like i said inbound sales works
+uh in a model in which
+you are bringing leads not paid
+customers but leads
+and then you have sales agents that
+convert those leads it's pretty similar
+to the other one where we have a launch
+date just
+just like before let's set it to a year
+later that's 2022.
+our poo so this is important if you're
+gonna have sales agents
+doing these sales it's impossible to get
+away with that on a 10
+month subscription per account you're
+probably going to have to be charging in
+the range of 500 per account for this
+for these numbers to make sense we'll
+we'll take a look in a second
+once again you can choose monthly or
+yearly uh you can choose the
+organic traffic conversion to lead now
+this is not to a paid account this is to
+a lead
+that then needs to be converted um paid
+traffic just like before you can define
+a budget let's
+say 100 sorry 1 500
+maximum of 25. cost per lead again not
+per
+not per paid customer but by lead okay
+so let's let's see how this looks
+in the inbound sales what we have is
+starting 2022 as we said
+uh we're going to have the number of
+leads converting from paid traffic
+at a cost per of 50 per lead then we
+have the number of leads coming from
+organic traffic
+and then the total number of leads
+generated now in this model where you
+have to do a demo or you have to jump in
+a call to complete the sale
+um you're going to need to you need
+human beings to do that and those are
+your agents
+you can control that here so you can say
+that the per the agent in charge of this
+is going to be the inbound sales agent
+and that's one of the
+that's just a drop down of the people
+that you have here under marketing and
+sales
+sales and you can choose which of these
+agents or which of these hires is in
+charge of this we have it as a default
+to the inbound sales agent
+and how many leads they can handle in a
+given month so what we're saying here
+is that one agent can handle 100 leads
+that means that
+as long as we have under 100 leads
+that's we're only going to need one guy
+but at
+the moment that increases to to 100 plus
+we're going to need
+a second person to help them out and
+that's going to be calculated
+automatically now
+the number of leads here is not very
+steep because our
+paid traffic is not that aggressive
+maybe we can increase this a little bit
+uh
+change that make it more steep that's 2
+000 a month
+and then maximum 100 000 let's say
+so this is going to drastically increase
+the number of leads generated per month
+and more importantly it's going to tell
+us how many agents we need to handle
+those leads
+so if you go to sgna here we're going to
+see that
+the number of sales agent is sales
+agents is going to increase
+automatically
+based on this right so we're saying that
+we need five four
+three and one one agent depending on the
+month um
+this is just based on this number if you
+set it to 25 that means that you're
+gonna need
+four times as many people it just
+depends on how many leads you expect a
+single agent to be able to handle and
+that's going to vary
+depending on your business and how the
+sales cycle works
+last but not least we have a conversion
+so the conversion rate from
+lead to sale which is now set to 10
+percent so now
+so if you go to the model we'll see how
+right now it's
+set to monthly just like before we have
+a number of new customers based on that
+lead nurturing process
+mrr subscribed and then we have a
+lifetime value subscriber per month and
+mri here
+annual would work the same but you can
+come in here and this is important you
+can come in here and check
+what the math looks like because the
+cost of acquisition for these customers
+it's not only the marketing anymore it's
+the marketing and the
+the lead nurturing the sales agents so
+right now you can see that the ltv
+calculation
+is less than one which means that you're
+actually losing money for acquisition
+but as your acquisition costs get more
+efficient that is increasing to 2.1
+1.8 so this is still not at the level we
+wanted to be
+now this is an easy way to tell that
+your business
+may not be viable with the current
+variable so you either
+estimate better conversion rates or you
+either charge more for your product
+or estimate better conversion rate from
+from marketing or
+needs or you know estimate a smaller
+amount of sales agents
+you know by changing those variables you
+can flip these numbers uh but that's the
+thing
+it's it's finding the right uh amount of
+variables and
+you know this model can very easily tell
+you if
+your business is logic logical like if
+your business model makes sense
+based on again how much it you estimate
+it's gonna cost you to convert these
+customers
+okay that's uh inbound sales last but
+not least let's look at outbound sales
+so this is actually the easiest one
+um so outbound sales assumes that you're
+gonna be doing
+um you're gonna be you're gonna have
+sales development representatives or
+or business development people that are
+gonna be reaching out
+outbound to uh companies
+so let's see how this looks sorry
+uh there we go okay so we have an
+expected launch just like before let's
+set it to
+june uh we have an arpu which again 10
+would not make sense here you're
+probably going to go with a 1500 or 2
+000
+plan to justify this many of these are
+yearly so i'm going to leave it nearly
+for now
+the churn rate let's say it's going to
+be five so 95 of your customers are
+renewing for a second year
+lifetime value skyrockets very quickly
+because you know you have a very low
+churn rate and then a very expensive
+plan
+that's good now the outbound reach out
+who's going to handle that we have
+this hard-coded as the outbound sales
+agent you can control that person here
+you can change their salary and all that
+from the teams and salaries sheet
+and then you can say that well starting
+at the launch of this which is june
+i'm going to be hiring one new agent
+every month
+all the way to a maximum of 10 and you
+can change this you could be 20 or
+whatever you want it to be
+and then we're saying that each one of
+these agents is going to close one deal
+per month on average
+that you know these are great deals
+these are 480 000 deals for your company
+so you can maybe get away with this
+we'll we'll find out in a second
+the last variable here is a sales cycle
+uh
+expected time so maybe the moment you
+hire an extra agent they're not going to
+close the sale right away there's going
+to be a delay on that
+so you can set this to one two three or
+six months as you prefer
+so let's set it to six and come back
+here
+so what we have here is the outbound
+model where we have a number of agents
+this is very important because that's
+those are the guys driving that traffic
+and then six months later you have
+the number of deals closed right we set
+a delay in ss six months
+and then we have one deal closed here
+this is an annual deal it's an annual
+deal that's two thousand dollars in mrr
+but
+if you multiply that by uh the by 12
+that's 24 000 that you're billing month
+over month
+uh you have your renewals just like
+before and so on uh let's look at how
+that
+looks in terms of acquisition costs uh
+it's good
+so you know assuming that these numbers
+are correct assuming that you're able to
+sell this
+uh you know if one agent closes one deal
+one sale every month you're still
+doing a create a great lte to cap ratio
+here
+you know more importantly you're billing
+them annually which means that you're
+going to have that cash flow up front
+which is going to be
+great for for not having to raise so
+much money
+all right so that's that for the
+variables um
+you know you can come in here into the
+fs advanced financial statement annual
+and figure out how this looks
+so you know this is a good way to test
+if this is realistic
+you know year one year maybe this is the
+launch year making
+2.5 million dollars a year too makes
+sense i think it's not crazy
+uh scaling that by 4x to next year
+is realistic an investor would expect
+you to do this in in the early stage
+series a stage that's expected
+but then after that notice that this is
+slowing down right you're not doubling
+it anymore so that may be too slow
+that may require you to for example be
+more aggressive about your budget in the
+future to make this model
+exciting but also realistic right that's
+the balance that you need to strike
+a couple of little little notes here
+little features on the sgna section
+uh based on the headcount we let you
+automatically estimate the size of your
+office
+so in sdna you can come in here and say
+well based on all these agents that
+we're automatically adding
+we're we have 31 people and if a seat in
+our co-working space or whatever cost
+400
+we're going to automatically estimate
+this here
+also we have uh tech support and
+customer success that's the last one
+which is based on the number of
+customers that you have and you can set
+this here you can total active customers
+you can define
+uh customer success or customer support
+people to support them
+and then we can say here that for every
+hundred customers we're gonna need a new
+agent and we're gonna pick
+out of our list of customer support
+people who's gonna be in charge of that
+so let's say the junior support
+and just like before the number of
+junior support agents is going to scale
+where is that
+sorry there you go tuna support is going
+to scale automatically
+based on your user base so if we for
+example just
+for the sake of an example we enable all
+these models
+which is going to cost a lot but also
+drive a lot of traffic that means
+that here in sgna we're going to have
+again proportionally scaling your
+customer success team as your business
+skills
+that is the magic of a model it's it's
+not only estimating revenue but also
+estimating
+the cost of serving of and and
+producing that revenue acquiring the
+customers serving the customers and so
+on
+so this business is looking profitable
+now um as you have you know positive net
+income
+some really nice ebitda margins remember
+that we haven't added our dev team so
+this is a product that
+doesn't exist yet because we only have a
+cto but
+the idea here is you know try to add as
+many of your as your
+as many of your expenses as possible
+into the model so that you can
+really project how your business is
+going to look like in the future
+all right so like i said this uh this
+sheet is available on our website for
+download you can find the link in the
+description if you want to
+download it hope that this was useful as
+a sort of a reference of how
+to project these towards the future make
+sure to hit that subscribe button and
+we'll see you next week
+you
